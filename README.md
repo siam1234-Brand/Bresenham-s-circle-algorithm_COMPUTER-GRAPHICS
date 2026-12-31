@@ -25,7 +25,7 @@ g++ main.cpp -o circle
 ./circle
 ```
 
-See also the [line version](https://github.com/siam1234-Brand/bresenham-s-mid-point-line-algorithm).
+See also the [line version](https://github.com/siam1234-Brand/midpoint-line-algorithm).
 
 ---
 
